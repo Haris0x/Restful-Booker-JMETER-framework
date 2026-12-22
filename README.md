@@ -37,6 +37,14 @@ Each run creates `results/<type>-<date and time>/` with:
 
 The script prints the figures and returns exit code 1 if a limit is broken. JMeter alone reports success even when requests fail.
 
+**In the JMeter window**, for looking at the plan or a quick check:
+
+1. Open `test-plans/booking-journey.jmx` with **File > Open**. It reads the files in `config` by itself.
+2. Click **Start**. It runs the smoke test.
+3. See the outcome in **View Results Tree** and **Summary Report**.
+
+To run another type, click **Settings** in the tree and change `testType` to `load` or `spike`. Use **Run > Clear All** between runs. The window does not check the limits, so use the script for real results.
+
 **Without PowerShell**, use JMeter directly. This gives the same report, but does not check the limits. JMeter needs a new `results` folder for each run.
 
 ```
@@ -90,7 +98,7 @@ Each user repeats these steps, with a pause of 1 to 3 seconds before each reques
 | 04 Delete | `DELETE /booking/{id}` | Status 201, this API's answer for a successful delete |
 | | `GET /booking/{id}` | Status 404, the booking is gone |
 
-Before the users start, a setUp group checks that the API is up and the sign-in works. If either check fails, the test stops.
+Before the users start, a setUp group loads any settings that were not given on the command line, then checks that the API is up and the sign-in works. If any of these fail, the test stops.
 
 ## Structure
 
@@ -108,11 +116,8 @@ docs/           report screenshot
 - **Sign-in on every journey:** the API's site says it resets every 10 minutes. Signing in again lets users recover.
 - **Token check:** the API answers 200 even for a wrong password, so the test checks for the token.
 - **After a failure:** the user starts a new journey, so one problem does not cause a chain of false failures.
+- **Result views:** the two listeners in the plan are for the JMeter window. They write no files, and command-line runs use the raw results file instead.
 - **Pauses** are not counted in transaction times.
-
-## Debugging
-
-Open `test-plans/booking-journey.jmx` in the JMeter window, passing the same `-q` files without `-n`, and add a **View Results Tree** listener. Do not save the listener in the plan, because it slows down real runs.
 
 ## Known limits
 
