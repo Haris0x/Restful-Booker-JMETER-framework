@@ -2,3 +2,4 @@ results/
 config/local.properties
 *.jtl
 jmeter.log
+temp/
