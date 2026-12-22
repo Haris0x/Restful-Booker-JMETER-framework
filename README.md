@@ -50,10 +50,10 @@ All three use the same test plan. Only the settings file changes.
 | Type | Users | Start-up | Length | Failed requests | 95% of requests within |
 |---|---|---|---|---|---|
 | Smoke | 1 | Immediate | 1 journey | None | Not checked |
-| Load | 10 | 30 seconds | 5 minutes | Under 1% | 3 seconds |
-| Spike | 10 | 1 second | 1 minute | Under 5% | 5 seconds |
+| Load | 10 | 30 seconds | 5 minutes | Under 1% | 1 second |
+| Spike | 10 | 1 second | 1 minute | Under 5% | 1 second |
 
-The limits are recommended values. The API has no published targets.
+The limits are recommended values, because the API has no published targets. The time limit was set after the first runs, where 95% of requests finished within about 0.25 seconds. One second leaves room for normal variation on a shared server.
 
 ## Results
 
