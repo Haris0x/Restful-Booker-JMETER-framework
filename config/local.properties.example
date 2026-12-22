@@ -1,0 +1,5 @@
+# Copy this file to local.properties and fill in both values.
+# They are the default username and password shown under Auth > CreateToken at
+# https://restful-booker.herokuapp.com/apidoc/index.html
+booker.username=
+booker.password=

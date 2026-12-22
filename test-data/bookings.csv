@@ -1,0 +1,21 @@
+firstname,lastname,totalprice,depositpaid,checkin,checkout,additionalneeds,updatedprice
+Amelia,Hughes,120,true,2027-01-04,2027-01-07,Breakfast,150
+Liam,O'Brien,245,false,2027-01-11,2027-01-15,Late checkout,260
+José,García,310,true,2027-01-18,2027-01-24,Airport pickup,295
+Priya,Sharma,89,true,2027-01-25,2027-01-26,Breakfast,99
+Noah,Smith-Jones,410,false,2027-02-01,2027-02-08,Extra bed,455
+Zoë,Müller,175,true,2027-02-09,2027-02-12,Vegetarian meals,180
+Ahmed,Khan,132,true,2027-02-15,2027-02-17,Parking,140
+Chloe,Martin,560,false,2027-02-20,2027-03-01,Breakfast,540
+Mateo,Rossi,205,true,2027-03-03,2027-03-06,Late checkout,230
+Fatima,Ali,99,true,2027-03-08,2027-03-09,Quiet room,110
+Ethan,Clark,340,false,2027-03-12,2027-03-18,Parking,365
+Sofia,Lopez,275,true,2027-03-20,2027-03-24,Extra bed,280
+Lucas,Silva,150,true,2027-03-27,2027-03-29,Breakfast,165
+Hannah,Becker,620,false,2027-04-01,2027-04-11,Airport pickup,650
+Omar,Hassan,118,true,2027-04-13,2027-04-15,Quiet room,125
+Grace,Wilson,230,true,2027-04-18,2027-04-21,Vegetarian meals,215
+Yuki,Tanaka,480,false,2027-04-24,2027-05-01,Breakfast,500
+Daniel,Novak,95,true,2027-05-03,2027-05-04,Parking,105
+Isla,McDonald,365,true,2027-05-07,2027-05-12,Extra bed,380
+Victor,Dubois,140,false,2027-05-15,2027-05-17,Late checkout,155
