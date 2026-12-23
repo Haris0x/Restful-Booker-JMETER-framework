@@ -222,3 +222,7 @@ The test plan has no fixed users, times or addresses. They all come from `config
 
 - They come from one computer and a shared public server. They show how the framework works, not how much load the API can take.
 - More than one load computer is not needed for 10 users, and has not been tested. JMeter supports it with remote servers and the `-R` option. Each server needs its own copy of the CSV file, and each one runs the full number of users.
+
+## Use of AI
+
+This project was built with AI-assisted coding. [PROMPTS.md](PROMPTS.md) lists the tool, the prompts in summary, and the plan.
