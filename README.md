@@ -162,6 +162,8 @@ Run on 2026-12-22 from one computer. The figures cover all requests, without the
 
 ![Statistics table from the report for load run 2](docs/load-report.png)
 
+The full report for load run 2, with all charts, is in [docs/load-test-report](docs/load-test-report). GitHub shows HTML files as code, so clone or download the repository and open `docs/load-test-report/index.html` in a browser.
+
 In the report, a transaction that was cut off when time ran out can show a minimum of 0 ms.
 
 ## Settings
@@ -192,7 +194,7 @@ The test plan has no fixed users, times or addresses. They all come from `config
 ├── test-data/bookings.csv      20 made-up bookings
 ├── test-plans/booking-journey.jmx
 ├── scripts/run.ps1             runs a test, builds the report and checks the limits
-├── docs/                       report screenshot
+├── docs/                       full report for load run 2, and a screenshot
 └── results/                    created by each run, not in Git
 ```
 
