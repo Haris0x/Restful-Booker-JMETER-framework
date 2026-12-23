@@ -5,7 +5,7 @@ JMeter performance tests for [Restful-Booker](https://restful-booker.herokuapp.c
 | | |
 |---|---|
 | **Load test** | 10 users for 5 minutes, about 128 API calls per user |
-| **Latest load result** | 1,276 requests, 0 failed, 95% within 249 ms |
+| **Latest load result** | 1,276 requests, 0 failed, 95% within 249 ms. See the [full report](#full-load-test-report). |
 | **Limits** | Under 1% failed, and 95% of requests within 1 second |
 | **Maximum users** | 10, because this is a shared practice server |
 
@@ -162,9 +162,18 @@ Run on 2026-12-22 from one computer. The figures cover all requests, without the
 
 ![Statistics table from the report for load run 2](docs/load-report.png)
 
-The full report for load run 2, with all charts, is in [docs/load-test-report](docs/load-test-report). GitHub shows HTML files as code, so clone or download the repository and open `docs/load-test-report/index.html` in a browser.
+### Full load test report
 
-In the report, a transaction that was cut off when time ran out can show a minimum of 0 ms.
+The HTML report for load run 2, with all charts, is in [docs/load-test-report](docs/load-test-report).
+
+| | Result | Limit | Met |
+|---|---|---|---|
+| Failed requests | 0 of 1,276 (0%) | Under 1% | Yes |
+| 95% of requests within | 249 ms | 1 second | Yes |
+
+GitHub shows HTML files as code, so clone or download the repository and open `docs/load-test-report/index.html` in a browser. **Statistics** on the first page has the figures for each request, and **Charts** shows how they changed during the run.
+
+A transaction that was cut off when time ran out can show a minimum of 0 ms.
 
 ## Settings
 
